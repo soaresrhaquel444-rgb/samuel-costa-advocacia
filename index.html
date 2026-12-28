@@ -116,11 +116,35 @@ footer ul{list-style:none}footer li{margin-bottom:9px}
 .press figcaption{background:#fff;color:#5a4a4e;font-size:14px;padding:16px 20px}
 .brand small{color:var(--gold)}
 @media(max-width:600px){.brand b{font-size:15px}}
+
+.news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.news{background:#fff;border:1px solid #ecd9dc;border-radius:16px;padding:28px;box-shadow:0 10px 30px rgba(43,13,22,.08);display:flex;flex-direction:column;min-width:0}
+.news .src{color:var(--gold2);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+.news h3{font-family:'Fraunces',serif;font-size:21px;line-height:1.3;color:var(--navy);margin-bottom:10px}
+.news p{color:#5a6272;font-size:15px;margin-bottom:18px}
+.news a{margin-top:auto;color:var(--navy);font-weight:800;font-size:14px}
+.ig-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ig-card{background:#fff;border:1px solid #ecd9dc;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(43,13,22,.08);min-width:0}
+.ig-card img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.ig-card div{padding:16px 18px}
+.ig-card b{font-family:'Fraunces',serif;color:var(--navy);font-size:16.5px;line-height:1.35;display:block;margin-bottom:6px}
+.ig-card span{color:#8a91a0;font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:44px}
+.step{background:var(--navy2);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:28px;min-width:0}
+.step .num{color:var(--gold);font-weight:800;margin-bottom:10px}
+.step h3{font-family:'Fraunces',serif;font-size:20px;margin-bottom:8px;color:#fff}
+.step p{color:#b9c3d4;font-size:15px}
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.faq details{background:#fff;border:1px solid #ecd9dc;border-radius:14px;padding:20px 22px;min-width:0}
+.faq summary{font-family:'Fraunces',serif;font-size:17px;color:var(--navy);cursor:pointer}
+.faq p{color:#5a6272;font-size:15px;margin-top:10px}
+@media(max-width:900px){.ig-grid,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.news-grid,.ig-grid,.steps,.faq{grid-template-columns:minmax(0,1fr)}.ig-card img{aspect-ratio:4/3}}
 </style></head><body>
 
 <header><div class="nav">
 <a class="brand" href="#inicio"><span><b>Samuel Costa</b><small>Advocacia Criminal · OAB/RO 11.733</small></span></a>
-<nav class="menu"><a href="#inicio">Início</a><a href="#atuacao">Atuação</a><a href="#sobre">Sobre mim</a><a href="#video">Vídeo</a><a href="#contato">Contato</a></nav>
+<nav class="menu"><a href="#inicio">Início</a><a href="#atuacao">Atuação</a><a href="#sobre">Sobre mim</a><a href="#video">Vídeo</a><a href="#materias">Matérias</a><a href="#instagram">Instagram</a><a href="#contato">Contato</a></nav>
 <a class="btn" href="https://wa.me/5569999229197?text=Ol%C3%A1%2C%20Dr.%20Samuel%21%20Preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica." target="_blank" rel="noopener">WhatsApp</a>
 </div></header>
 
@@ -184,6 +208,55 @@ footer ul{list-style:none}footer li{margin-bottom:9px}
 <figcaption>Entrevista no programa Boa Tarde Rondônia, em Porto Velho.</figcaption></figure>
 </div></section>
 
+
+<!-- MATERIAS: para atualizar, duplique um card .news trocando fonte/data, titulo, resumo e link. -->
+<section id="materias" style="background:#faf6f3;padding-top:0"><div class="wrap">
+<div class="left-head"><div class="eyebrow">Matérias e notícias</div>
+<h2>Samuel Costa <em>na imprensa</em></h2>
+<p class="lead">Entrevistas, alertas e atuação em casos de repercussão em Rondônia. Toque para ler a matéria completa na fonte.</p></div>
+<div class="news-grid">
+<article class="news"><div class="src">Capital Brasil · 28/12/2026</div><h3>Golpe da carta de crédito é alertado por Samuel Costa</h3><p>O criminalista alerta para falsos vendedores que usam o sonho da casa própria para pedir pagamentos antecipados, conduta que pode configurar estelionato.</p><a href="https://www.capitalbrasil.com.br/noticia/golpe-da-carta-de-credito-e-alertado-por-samuel-costa" target="_blank" rel="noopener">Ler a matéria →</a></article>
+<article class="news"><div class="src">Mais Rondônia · 26/12/2026</div><h3>Indulto natalino de 2026: entenda por que Bolsonaro e outros condenados pelo STF não foram beneficiados</h3><p>Em entrevista ao Informa Rondônia, Samuel Costa explicou os critérios do decreto presidencial e as restrições aos condenados pelo Supremo Tribunal Federal.</p><a href="https://maisrondonia.com.br/indulto-natalino-de-2026-entenda-por-que-bolsonaro-e-outros-condenados-pelo-stf-nao-foram-beneficiados.htm" target="_blank" rel="noopener">Ler a matéria →</a></article>
+<article class="news"><div class="src">Portal 364 · 15/12/2026</div><h3>Justiça barra reintegração no Belmont e famílias ribeirinhas ganham alívio às vésperas do Natal</h3><p>Estratégia jurídica liderada por Samuel Costa no caso da comunidade Belmont, em Porto Velho, com reconhecimento da impossibilidade de reintegração neste momento.</p><a href="https://www.portal364.com/2026/12/justica-barra-reintegracao-no-belmont.html" target="_blank" rel="noopener">Ler a matéria →</a></article>
+<article class="news"><div class="src">Portal 364 · 24/11/2026</div><h3>Justiça Federal entra no caso Belmont: possível área da União muda disputa por terras em Porto Velho</h3><p>Samuel Costa Menezes e a equipe de defesa pediram a suspensão da reintegração de posse que ameaça centenas de famílias da comunidade.</p><a href="https://www.portal364.com/2026/11/justica-federal-entra-no-caso-belmont.html" target="_blank" rel="noopener">Ler a matéria →</a></article>
+</div></div></section>
+
+<!-- INSTAGRAM: para atualizar, troque imagem ig-*.jpg, titulo, data e link de cada card .ig-card pelos posts novos. -->
+<section id="instagram" style="background:#faf6f3;padding-top:0"><div class="wrap">
+<div class="left-head"><div class="eyebrow">Instagram</div>
+<h2>Acompanhe no <em>Instagram</em></h2>
+<p class="lead">Vídeos e orientações do Dr. Samuel sobre direitos, golpes e temas criminais. Toque em um post para assistir.</p></div>
+<div class="ig-grid">
+<a class="ig-card" href="https://www.instagram.com/reel/DheRvPxOU71/" target="_blank" rel="noopener"><img src="ig-DheRvPxOU71.jpg" alt="Post do Instagram sobre acompanhante em cirurgia"><div><b>Impedir acompanhante na cirurgia não é decisão arbitrária</b><span>@samuelcosta_advcriminalista · 27/12/2026</span></div></a>
+<a class="ig-card" href="https://www.instagram.com/reel/DhZRp2tu6lJ/" target="_blank" rel="noopener"><img src="ig-DhZRp2tu6lJ.jpg" alt="Post do Instagram sobre indulto de Natal"><div><b>Por que os condenados pelo 8 de janeiro não receberam o indulto?</b><span>@samuelcosta_advcriminalista · 25/12/2026</span></div></a>
+<a class="ig-card" href="https://www.instagram.com/reel/DhTydCKun8l/" target="_blank" rel="noopener"><img src="ig-DhTydCKun8l.jpg" alt="Post do Instagram sobre indulto natalino 2026"><div><b>Indulto natalino 2026: você ou alguém da sua família tem direito?</b><span>@samuelcosta_advcriminalista · 23/12/2026</span></div></a>
+</div>
+<p style="text-align:center;margin-top:30px"><a class="btn" href="https://www.instagram.com/samuelcosta_advcriminalista/" target="_blank" rel="noopener">Seguir @samuelcosta_advcriminalista</a></p>
+</div></section>
+
+<svg class="curve" viewBox="0 0 1440 44" preserveAspectRatio="none" aria-hidden="true" style="background:#faf6f3"><path d="M0,44 L0,38 Q720,-20 1440,38 L1440,44 Z" fill="#2b0d16"/></svg>
+<section class="dark" id="atendimento"><div class="wrap">
+<div class="left-head"><div class="eyebrow">Como funciona</div>
+<h2>Como funciona <em>o atendimento</em></h2>
+<p class="lead">Simples e direto, do primeiro contato à defesa do seu caso.</p></div>
+<div class="steps">
+<div class="step"><div class="num">Passo 1</div><h3>Chame no WhatsApp</h3><p>Conte o caso com sigilo. Em urgência, como prisão ou intimação, chame na hora.</p></div>
+<div class="step"><div class="num">Passo 2</div><h3>Análise do caso</h3><p>O Dr. Samuel analisa documentos e fatos e explica os caminhos possíveis, sem promessa de resultado.</p></div>
+<div class="step"><div class="num">Passo 3</div><h3>Defesa e acompanhamento</h3><p>Defesa técnica em cada fase, com você informado sobre os próximos passos.</p></div>
+</div>
+</div></section>
+<svg class="curve" viewBox="0 0 1440 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0,0 L1440,0 L1440,6 Q720,64 0,6 Z" fill="#2b0d16"/></svg>
+
+<section id="duvidas"><div class="wrap">
+<div class="left-head"><div class="eyebrow">Perguntas frequentes</div>
+<h2>Dúvidas <em>comuns</em></h2></div>
+<div class="faq">
+<details><summary>Um familiar foi preso. O que fazer primeiro?</summary><p>Chame um advogado criminalista o quanto antes e evite depoimentos sem orientação. As primeiras horas e a audiência de custódia são decisivas.</p></details>
+<details><summary>Recebi intimação da delegacia. Preciso de advogado?</summary><p>É recomendável. Antes de depor, você tem direito a orientação e a não produzir prova contra si mesmo.</p></details>
+<details><summary>Quem tem direito ao indulto de Natal?</summary><p>Depende dos requisitos do decreto presidencial e da análise do juiz da execução. Cada caso precisa ser conferido individualmente.</p></details>
+<details><summary>O atendimento é só em Porto Velho?</summary><p>Não. O atendimento é em Porto Velho e online para todo o Brasil, direto pelo WhatsApp.</p></details>
+</div></div></section>
+
 <svg class="curve" viewBox="0 0 1440 44" preserveAspectRatio="none" aria-hidden="true" style="background:#faf6f3"><path d="M0,44 L0,38 Q720,-20 1440,38 L1440,44 Z" fill="#2b0d16"/></svg>
 <section class="dark" id="contato" style="padding-top:30px"><div class="wrap">
 <div class="left-head"><div class="eyebrow">Localização e contato</div>
@@ -196,7 +269,7 @@ footer ul{list-style:none}footer li{margin-bottom:9px}
 <a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=Porto+Velho+RO" target="_blank" rel="noopener">Abrir no Google Maps</a></div>
 <div class="info-card"><div class="eyebrow">Telefone &amp; WhatsApp</div>
 <p class="phone">(69) 99922-9197</p>
-<p>Instagram: @samuelcosta_advcriminalista</p>
+<p>Instagram: <a href="https://www.instagram.com/samuelcosta_advcriminalista/" target="_blank" rel="noopener" style="color:#fff;font-weight:700">@samuelcosta_advcriminalista</a></p>
 <a class="btn" href="https://wa.me/5569999229197?text=Ol%C3%A1%2C%20Dr.%20Samuel%21%20Preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica." target="_blank" rel="noopener">Iniciar conversa no WhatsApp</a></div>
 </div>
 <div class="map-card"><div class="map-head"><b>Mapa de localização</b><span>Porto Velho — RO</span></div>
@@ -208,9 +281,9 @@ footer ul{list-style:none}footer li{margin-bottom:9px}
 <footer><div class="foot">
 <div><h4>Samuel Costa</h4><div class="gold-line">OAB/RO 11.733 · Direito Criminal · Porto Velho — RO</div>
 <p>Advocacia criminal com defesa técnica e compromisso com as garantias de cada cliente, em Porto Velho e em todo o Brasil.</p></div>
-<div><h4>Navegação</h4><ul><li><a href="#inicio">Início</a></li><li><a href="#atuacao">Atuação</a></li><li><a href="#sobre">Sobre mim</a></li><li><a href="#video">Vídeo</a></li><li><a href="#contato">Localização e contato</a></li></ul></div>
+<div><h4>Navegação</h4><ul><li><a href="#inicio">Início</a></li><li><a href="#atuacao">Atuação</a></li><li><a href="#sobre">Sobre mim</a></li><li><a href="#video">Vídeo</a></li><li><a href="#materias">Matérias</a></li><li><a href="#instagram">Instagram</a></li><li><a href="#contato">Localização e contato</a></li></ul></div>
 <div><h4>Atendimento</h4>
-<p>Porto Velho/RO<br>Online para todo o Brasil<br>WhatsApp: (69) 99922-9197</p>
+<p>Porto Velho/RO<br>Online para todo o Brasil<br>WhatsApp: (69) 99922-9197<br>Instagram: <a href="https://www.instagram.com/samuelcosta_advcriminalista/" target="_blank" rel="noopener">@samuelcosta_advcriminalista</a></p>
 <p style="margin-top:16px"><a class="btn" href="https://wa.me/5569999229197" target="_blank" rel="noopener">Conversar no WhatsApp</a></p></div>
 </div>
 <div class="foot-bottom"><span>© 2026 Samuel Costa (OAB/RO 11.733). Todos os direitos reservados.</span>
