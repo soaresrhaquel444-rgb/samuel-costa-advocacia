@@ -222,6 +222,15 @@ footer ul{list-style:none}footer li{margin-bottom:9px}
 <p>Em entrevista à Rema TV 5.1, Samuel Costa Menezes alerta sobre falsas cartas de crédito contempladas, usadas para enganar pessoas de boa-fé com promessas de contemplação imediata e pedidos de pagamento antecipado.</p>
 <p>Antes de qualquer transferência, verifique a empresa, a autenticidade da carta e as condições do contrato. Não faça Pix sem confirmar a legitimidade da negociação.</p>
 <a class="btn" href="https://www.instagram.com/reel/DhkZuTpNVQq/" target="_blank" rel="noopener">Assistir ao vídeo</a></div>
+</div>
+<div class="wrap two light-two reel-row">
+<div><div class="eyebrow">Vídeo | Direitos fundamentais</div>
+<h2>Defender direitos é defender a <em>democracia</em></h2>
+<p>Em reflexão gravada no último dia de 2026, Samuel Costa Menezes defende que liberdade e justiça dependem do respeito aos direitos fundamentais e ao Estado Democrático de Direito.</p>
+<p>Para a advocacia criminal, proteger garantias constitucionais e o devido processo legal é enfrentar arbitrariedades e manter a defesa acima da opinião pública.</p>
+<a class="btn" href="https://wa.me/5569999229197?text=Ol%C3%A1%2C%20Dr.%20Samuel%21%20Vi%20seu%20v%C3%ADdeo%20sobre%20liberdade%20e%20justi%C3%A7a%20e%20quero%20conversar." target="_blank" rel="noopener">Falar agora</a></div>
+<div class="photo-frame video-frame" style="border-color:rgba(142,36,56,.45)"><div class="video-wrap"><video class="reel-video" src="samuel-reel-democracia.mp4" poster="ig-DhoQJkLNeom.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo de Samuel Costa Menezes falando sobre liberdade, justiça e democracia"></video><button type="button" class="sound-btn" aria-pressed="false" aria-label="Ouvir vídeo com som">🔊</button></div>
+<div class="caption"><b style="color:#2b0d16">Liberdade e justiça</b><span>Direitos fundamentais</span></div></div>
 </div></section>
 
 <section style="background:#faf6f3;padding-top:0"><div class="wrap">
@@ -368,6 +377,42 @@ footer ul{list-style:none}footer li{margin-bottom:9px}
 <a class="float" href="https://wa.me/5569999229197?text=Ol%C3%A1%2C%20Dr.%20Samuel%21%20Preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica." target="_blank" rel="noopener" aria-label="Falar com Samuel Costa Menezes no WhatsApp">
 <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg></a>
 <script>
-(function(){document.querySelectorAll('.video-wrap').forEach(function(w){var v=w.querySelector('video'),b=w.querySelector('.sound-btn');if(!v||!b)return;var t;b.style.transition='opacity .4s';function hide(){clearTimeout(t);t=setTimeout(function(){b.style.opacity='0';b.style.pointerEvents='none';},1200);}b.addEventListener('click',function(){if(v.muted){v.muted=false;v.currentTime=0;var p=v.play();if(p&&p.catch)p.catch(function(){});b.textContent='🔇';b.setAttribute('aria-pressed','true');b.setAttribute('aria-label','Silenciar vídeo');}else{v.muted=true;b.textContent='🔊';b.setAttribute('aria-pressed','false');b.setAttribute('aria-label','Ouvir vídeo com som');}hide();});v.addEventListener('click',function(){b.style.opacity='1';b.style.pointerEvents='auto';hide();});});})();
+(function(){
+var wraps=[].slice.call(document.querySelectorAll('.video-wrap'));
+var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+wraps.forEach(function(w){
+ var v=w.querySelector('video'),b=w.querySelector('.sound-btn');
+ if(!v||!b)return;
+ var t,soundOn=false,visible=false;
+ b.style.transition='opacity .4s';
+ function play(){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+ function show(){clearTimeout(t);b.style.opacity='1';b.style.pointerEvents='auto';}
+ function hide(){clearTimeout(t);t=setTimeout(function(){b.style.opacity='0';b.style.pointerEvents='none';},1200);}
+ function resetSound(){soundOn=false;v.muted=true;v.loop=true;b.textContent='🔊';b.setAttribute('aria-pressed','false');b.setAttribute('aria-label','Ouvir vídeo com som');}
+ function pauseAndReset(){v.pause();if(soundOn){resetSound();show();}}
+ b.addEventListener('click',function(){
+  if(v.muted){
+   wraps.forEach(function(other){var ov=other.querySelector('video');if(ov&&ov!==v&&!ov.muted){ov.muted=true;ov.loop=true;var ob=other.querySelector('.sound-btn');if(ob){ob.textContent='🔊';ob.setAttribute('aria-pressed','false');ob.setAttribute('aria-label','Ouvir vídeo com som');ob.style.opacity='1';ob.style.pointerEvents='auto';}}});
+   soundOn=true;v.muted=false;v.loop=false;v.currentTime=0;play();
+   b.textContent='🔇';b.setAttribute('aria-pressed','true');b.setAttribute('aria-label','Silenciar vídeo');
+  }else{
+   resetSound();if(visible&&!document.hidden)play();
+  }
+  hide();
+ });
+ v.addEventListener('click',function(){show();hide();});
+ v.addEventListener('ended',function(){resetSound();show();v.currentTime=0;if(visible&&!document.hidden&&!reduce)play();});
+ document.addEventListener('visibilitychange',function(){if(document.hidden)pauseAndReset();else if(visible&&!reduce){resetSound();play();}});
+ if('IntersectionObserver' in window){
+  new IntersectionObserver(function(entries){
+   entries.forEach(function(e){
+    visible=e.isIntersecting&&e.intersectionRatio>=0.35;
+    if(visible){if(!soundOn&&!document.hidden&&!reduce){v.muted=true;v.loop=true;play();}}
+    else pauseAndReset();
+   });
+  },{threshold:[0,0.35,0.6]}).observe(v);
+ }else if(!reduce){v.muted=true;play();}
+});
+})();
 </script>
 </body></html>
